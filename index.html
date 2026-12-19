@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>FormVault Privacy Policy</title>
+  <style>
+    :root { color-scheme: dark; }
+    body {
+      margin: 0;
+      padding: 40px 20px;
+      background: #0A0A0C;
+      color: #F6F4EF;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+      line-height: 1.65;
+    }
+    .container {
+      max-width: 720px;
+      margin: 0 auto;
+      background: #131418;
+      border: 1px solid #2A2D36;
+      border-radius: 20px;
+      padding: 36px;
+    }
+    .badge {
+      display: inline-block;
+      padding: 5px 12px;
+      border-radius: 999px;
+      font-size: 12px;
+      font-weight: 600;
+      letter-spacing: 0.04em;
+      color: #E5C07B;
+      background: rgba(229, 192, 123, 0.14);
+      border: 1px solid rgba(229, 192, 123, 0.35);
+      margin-bottom: 16px;
+    }
+    h1 { margin: 0 0 8px; font-size: 28px; }
+    h2 { margin: 28px 0 10px; font-size: 18px; color: #E5C07B; }
+    p, li { color: #B4B7C2; font-size: 15px; }
+    ul { padding-left: 20px; }
+    .meta { color: #7C808D; font-size: 13px; margin-bottom: 24px; }
+    a { color: #E5C07B; }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <div class="badge">100% ON-DEVICE · ZERO CLOUD</div>
+    <h1>FormVault Privacy Policy</h1>
+    <p class="meta">Effective Date: December 19, 2026 · App Package: com.roger.formvault</p>
+
+    <p>FormVault ("we", "our", or "the app") is designed from the ground up as a 100% offline, privacy-first body progress photo vault. We do not operate developer servers, do not require an account, and do not collect, transmit, or sell your personal data or photos.</p>
+
+    <h2>1. Data Storage &amp; Encryption</h2>
+    <ul>
+      <li>All check-in photos and weight logs are encrypted on your device using <strong>AES-256-GCM</strong> with keys stored in the Android Hardware Keystore.</li>
+      <li>Encrypted files are kept strictly inside the app's private internal sandbox and are never automatically added to your system Gallery or MediaStore.</li>
+      <li>Deleting a check-in permanently deletes the corresponding encrypted file from your device.</li>
+    </ul>
+
+    <h2>2. On-Device AI Processing</h2>
+    <p>Pose alignment guides and automatic face-blurring use Google ML Kit models running locally on your device. No images or video frames are ever uploaded to external servers for processing.</p>
+
+    <h2>3. Permissions Usage</h2>
+    <ul>
+      <li><strong>Camera:</strong> Used solely to capture check-in photos when you open the in-app camera.</li>
+      <li><strong>Microphone (Optional):</strong> Used solely for hands-free Voice "Now" shutter triggering when you explicitly enable that mode. Audio is never recorded or stored.</li>
+      <li><strong>Biometrics:</strong> Used locally via Android BiometricPrompt to unlock your private vault. Biometric data never leaves Android's secure hardware.</li>
+    </ul>
+
+    <h2>4. Exports &amp; Backups</h2>
+    <p>Exported share cards (PNG), timelapse videos (MP4), and encrypted backups (<code>.fvault</code>) are saved only to folders or cloud providers (such as your personal Google Drive) that you explicitly choose via the Android system file picker.</p>
+
+    <h2>5. Purchases &amp; Billing</h2>
+    <p>Optional Pro upgrades (Annual subscription or Lifetime one-time unlock) are processed securely by Google Play Billing. We do not receive or store your payment card information.</p>
+
+    <h2>6. Children's Privacy</h2>
+    <p>FormVault is not directed to children under 13 and does not knowingly collect any information from children.</p>
+
+    <h2>7. Contact</h2>
+    <p>If you have any questions about this Privacy Policy, please contact us at <a href="mailto:flyrogermail@gmail.com">flyrogermail@gmail.com</a>.</p>
+  </div>
+</body>
+</html>
